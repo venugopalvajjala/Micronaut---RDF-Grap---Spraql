@@ -1,0 +1,15 @@
+micronaut:
+  application:
+    name: real-estate-backend
+  server:
+    port: 8080
+  router:
+    static-resources:
+      default:
+        enabled: true
+  security:
+    enabled: false
+
+rdf:
+  dataset: "tdb-dataset"
+  location: "data/tdb"

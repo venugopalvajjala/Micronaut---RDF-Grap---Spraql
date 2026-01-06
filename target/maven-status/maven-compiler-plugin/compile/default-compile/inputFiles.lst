@@ -1,0 +1,15 @@
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\model\Amenity.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\service\AgentService.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\controller\CityController.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\model\Agent.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\Application.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\model\City.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\service\PropertyService.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\controller\PropertyController.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\model\Property.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\controller\AmenityController.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\service\AmenityService.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\service\CityService.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\repository\RDFRepository.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\controller\AgentController.java
+D:\FullStack\Micronaut + RDF Grap + Spraql\src\main\java\com\realestate\exception\GlobalExceptionHandler.java

@@ -1,0 +1,66 @@
+@prefix : <http://realestate.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Property a rdfs:Class ;
+    rdfs:label "Property" .
+
+:City a rdfs:Class ;
+    rdfs:label "City" .
+
+:Agent a rdfs:Class ;
+    rdfs:label "Agent" .
+
+:Amenity a rdfs:Class ;
+    rdfs:label "Amenity" .
+
+:id a rdf:Property ;
+    rdfs:label "ID" ;
+    rdfs:domain :Property, :City, :Agent, :Amenity ;
+    rdfs:range xsd:string .
+
+:name a rdf:Property ;
+    rdfs:label "Name" ;
+    rdfs:domain :Property, :City, :Agent, :Amenity ;
+    rdfs:range xsd:string .
+
+:description a rdf:Property ;
+    rdfs:label "Description" ;
+    rdfs:domain :Property, :Amenity ;
+    rdfs:range xsd:string .
+
+:price a rdf:Property ;
+    rdfs:label "Price" ;
+    rdfs:domain :Property ;
+    rdfs:range xsd:double .
+
+:country a rdf:Property ;
+    rdfs:label "Country" ;
+    rdfs:domain :City ;
+    rdfs:range xsd:string .
+
+:email a rdf:Property ;
+    rdfs:label "Email" ;
+    rdfs:domain :Agent ;
+    rdfs:range xsd:string .
+
+:phone a rdf:Property ;
+    rdfs:label "Phone" ;
+    rdfs:domain :Agent ;
+    rdfs:range xsd:string .
+
+:hasCity a rdf:Property ;
+    rdfs:label "Has City" ;
+    rdfs:domain :Property ;
+    rdfs:range :City .
+
+:hasAgent a rdf:Property ;
+    rdfs:label "Has Agent" ;
+    rdfs:domain :Property ;
+    rdfs:range :Agent .
+
+:hasAmenity a rdf:Property ;
+    rdfs:label "Has Amenity" ;
+    rdfs:domain :Property ;
+    rdfs:range :Amenity .

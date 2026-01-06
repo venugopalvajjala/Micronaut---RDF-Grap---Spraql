@@ -1,0 +1,15 @@
+com\realestate\model\Agent.class
+com\realestate\model\Amenity.class
+com\realestate\controller\CityController.class
+com\realestate\model\Property.class
+com\realestate\service\AmenityService.class
+com\realestate\controller\AmenityController.class
+com\realestate\exception\GlobalExceptionHandler.class
+com\realestate\Application.class
+com\realestate\controller\PropertyController.class
+com\realestate\model\City.class
+com\realestate\service\CityService.class
+com\realestate\service\AgentService.class
+com\realestate\controller\AgentController.class
+com\realestate\repository\RDFRepository.class
+com\realestate\service\PropertyService.class
